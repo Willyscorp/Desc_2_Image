@@ -1,0 +1,7 @@
+streamlit
+transformers
+accelerate
+safetensors
+Pillow
+torch
+bitsandbytes
